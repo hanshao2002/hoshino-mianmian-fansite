@@ -1,0 +1,14 @@
+{
+  "name": "hoshino-mianmian-fansite",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "echo \"static site, no build needed\"",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11"
+  }
+}
