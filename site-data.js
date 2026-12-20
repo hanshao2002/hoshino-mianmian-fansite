@@ -493,25 +493,30 @@ const SITE_DATA = {
   /* ════════════════════════════════════════════
      ★★★ 直播日程（最常改的就是这里）★★★
      ════════════════════════════════════════════
-     当前为空列表（页面会显示"近期暂无直播安排"占位）。
-     要排直播日程，把下面 SCHEDULE: [] 换成真实日程列表：
+     当前为每周固定直播（周一~周五 15:00，周六日 20:00，自动生成）。
+     临时加场 / 活动 / 单独休息：在 SCHEDULE 列表里加带 date 的条目即可，
+     会优先显示；休息日用 type:'rest'，会盖掉当天的直播标记。
+     写法示例：
   SCHEDULE: [
-    { date:'2026-11-28', time:'20:00', title:'歌回', type:'live' },
-    { date:'2026-11-30', time:'19:00', title:'周年活动', type:'event' },
-    { date:'2026-12-02', title:'休息', type:'rest' },
-    { weekday:1, title:'固定休息', type:'rest', repeat:'weekly' },
+    { date:'2026-12-25', title:'圣诞休息', type:'rest' },
+    { date:'2026-12-26', time:'20:00', title:'周年特别歌回', type:'event' },
   ],
-
      ── 写法说明 ──
-     单日直播：{ date:'2026-11-28', time:'20:00', title:'歌回', type:'live' }
+     单日条目：{ date:'2026-11-28', time:'20:00', title:'歌回', type:'live' }
        · date = 日期（年-月-日），time = 开播时间（可留空表示全天），title = 标题
        · type 三选一：live（直播·粉点）/ event（活动·蓝点）/ rest（休息·灰点+休字）
-     每周固定休息日：不用写进列表，改下面 WEEKLY_REST 的开关即可
-       （当然你想手动写 repeat:'weekly' 的条目也支持，weekday 0=周日…6=周六）
-     同一天想排多场？就写两行同一天的，完全没问题。
-     加/删日程：复制或删除一整行 {} 即可，日历、详情、倒计时全部自动更新。
+     每周固定条目：{ weekday:0~6, time:'15:00', title:'日常直播', type:'live', repeat:'weekly' }
+       · weekday 0=周日 1=周一 … 6=周六；repeat:'weekly' 表示每周自动重复
      ─────────────────────────────────────────── */
-  SCHEDULE: [],
+  SCHEDULE: [
+    { weekday:1, time:'15:00', title:'日常直播', type:'live', repeat:'weekly' },
+    { weekday:2, time:'15:00', title:'日常直播', type:'live', repeat:'weekly' },
+    { weekday:3, time:'15:00', title:'日常直播', type:'live', repeat:'weekly' },
+    { weekday:4, time:'15:00', title:'日常直播', type:'live', repeat:'weekly' },
+    { weekday:5, time:'15:00', title:'日常直播', type:'live', repeat:'weekly' },
+    { weekday:6, time:'20:00', title:'周末直播', type:'live', repeat:'weekly' },
+    { weekday:0, time:'20:00', title:'周末直播', type:'live', repeat:'weekly' },
+  ],
 
   /* ─────────────────────────────────────────────
      固定休息日开关（每周自动重复，不用写进上面的日程列表）
