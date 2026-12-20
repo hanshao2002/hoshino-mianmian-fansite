@@ -1157,7 +1157,10 @@ const GOODS_STATUS_CLASS = { '现货':'in', '预售中':'pre', '已售罄':'out'
 
   function eventsOf(dateKey, weekday){
     const list = dated.filter(s => s.date === dateKey);
-    weekly.forEach(w => { if (w.weekday === weekday) list.push(w); });
+    // 当天列了休息（rest）时，盖掉当天的每周固定直播
+    if (!list.some(e => e.type === 'rest')) {
+      weekly.forEach(w => { if (w.weekday === weekday) list.push(w); });
+    }
     return list;
   }
 
@@ -1229,7 +1232,19 @@ const GOODS_STATUS_CLASS = { '现货':'in', '预售中':'pre', '已售罄':'out'
   const upWrap = $('#upcomingList');
   function nextLives(){
     const now = new Date();
-    return dated.filter(s => s.type === 'live')
+    // 把每周固定的 live 展开成未来 7 天内的具体日期
+    const restDates = new Set(dated.filter(s => s.type === 'rest').map(s => s.date));
+    const expanded = [];
+    weekly.filter(w => w.type === 'live').forEach(w => {
+      for (let i = 0; i < 7; i++) {
+        const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + i);
+        const key = fmt(d);
+        if (d.getDay() === w.weekday && !restDates.has(key)) {
+          expanded.push({ date: key, time: w.time || '', title: w.title });
+        }
+      }
+    });
+    return dated.filter(s => s.type === 'live').concat(expanded)
       .map(s => ({ ...s, at: new Date(s.date + 'T' + (s.time || '20:00') + ':00') }))
       .sort((a, b) => a.at - b.at)
       .filter((s, i, arr) => s.at >= now || arr.indexOf(s) < 3) // 保留最近场次供显示回放
