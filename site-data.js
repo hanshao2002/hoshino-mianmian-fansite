@@ -457,7 +457,6 @@ const SITE_DATA = {
   MUSIC: {
     enabled: true,          // false = 隐藏唱片按钮
     tracks: [               // 播放列表，按顺序播放，可随意增删
-      { src:'music/水为媒-翻唱.mp3', title:'《水为媒》翻唱' },
       { src:'music/柠檬物语.mp3',   title:'《柠檬物语》' },
       { src:'music/草莓物语.mp3',   title:'《草莓物语》' },
       { src:'music/蜜桃物语.mp3',   title:'《蜜桃物语》' },
