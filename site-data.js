@@ -432,7 +432,8 @@ const SITE_DATA = {
     { text:'觉得放着不管这孩子被人卖了还得帮人数钱。', from:'冷夜之殇' },
     { text:'汉堡憨包憨八嘎～可爱可耐老克爱～。', from:'少卿sama' },
     { text:'希望以后的路我们一起走下去。', from:'四月落雪' },
-    { text:'很喜欢安安静静听汉堡唱歌，在这里觉得很放松。', from:'量子的赞歌' },
+    { text:'很喜欢安安静静听汉堡唱歌，在这里觉得很放松。', from:'量子的赞歌' }, 
+    { text:'唱的好里面最甜的，甜妹里唱的最好的。', from:'天际sama' },
   ],
 
   // —— 背景弹幕（粉丝留言会以弹幕形式在网站背景缓缓飘过）——
@@ -488,6 +489,8 @@ const SITE_DATA = {
     { name:'量子的赞歌', title:'呆呆', avatar:'🙂', image:'images/fans/量子的赞歌.webp', thanks:'遍历万千路径，走向一场注定' },
     { name:'临江见暮雪', title:'神秘金主', avatar:'🙂', image:'images/fans/暮雪.webp', thanks:'暮雪宝宝永远开心！' },
     { name:'四月落雪', title:'叮叮当当', avatar:'🙂', image:'images/fans/暮雪.webp', thanks:'叮叮当当QQ响起竟是落雪nayo'},
+    { name:'天际sama', title:'天际sama', avatar:'🙂', image:'images/fans/天际.webp', thanks:'我最爱汉堡了！'},
+    { name:'挖机', title:'Burger lover', avatar:'🙂', image:'images/fans/挖机.webp', thanks:'世界第一蒋涵公主殿下!！'},
   ],
 
   /* ════════════════════════════════════════════
