@@ -491,6 +491,7 @@ const SITE_DATA = {
     { name:'四月落雪', title:'叮叮当当', avatar:'🙂', image:'images/fans/暮雪.webp', thanks:'叮叮当当QQ响起竟是落雪nayo'},
     { name:'天际sama', title:'天际sama', avatar:'🙂', image:'images/fans/天际.webp', thanks:'我最爱汉堡了！'},
     { name:'挖机', title:'Burger lover', avatar:'🙂', image:'images/fans/挖机.webp', thanks:'世界第一蒋涵公主殿下!！'},
+    { name:'纯钧亦为秋筠', title:'鞋袜品鉴官', avatar:'🙂', image:'images/fans/纯钧亦为秋筠.webp', thanks:'我爱白丝！！！我爱Loli！！'},
   ],
 
   /* ════════════════════════════════════════════
