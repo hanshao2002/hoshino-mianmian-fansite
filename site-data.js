@@ -487,7 +487,7 @@ const SITE_DATA = {
     { name:'ACG-777', title:'神秘金主', avatar:'🙂', image:'images/fans/ACG-777.webp', thanks:'上古老资历！！77哥！' },
     { name:'量子的赞歌', title:'呆呆', avatar:'🙂', image:'images/fans/量子的赞歌.webp', thanks:'遍历万千路径，走向一场注定' },
     { name:'临江见暮雪', title:'蒋涵唯一老婆', avatar:'🙂', image:'images/fans/暮雪.webp', thanks:'暮雪宝宝永远开心！' },
-    { name:'四月落雪', title:'叮叮当当', avatar:'🙂', image:'images/fans/暮雪.webp', thanks:'叮叮当当QQ响起竟是落雪nayo'},
+    { name:'四月落雪', title:'叮叮当当', avatar:'🙂', image:'images/fans/四月落雪.webp', thanks:'叮叮当当QQ响起竟是落雪nayo'},
     { name:'天际sama', title:'天际sama', avatar:'🙂', image:'images/fans/天际.webp', thanks:'我最爱汉堡了！'},
     { name:'挖机', title:'Burger lover', avatar:'🙂', image:'images/fans/挖机.webp', thanks:'世界第一蒋涵公主殿下!！'},
     { name:'纯钧亦为秋筠', title:'鞋袜品鉴官', avatar:'🙂', image:'images/fans/纯钧亦为秋筠.webp', thanks:'我爱白丝！！！我爱Loli！！'},
