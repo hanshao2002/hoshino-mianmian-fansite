@@ -1,5 +1,5 @@
 // 定时抓取主播 B 站公开数据，写入 data.json
-// 由 GitHub Actions 每小时运行一次；也可本地手动执行：node scripts/update-stats.mjs
+// 由 GitHub Actions 每 24 小时运行一次；也可本地手动执行：node scripts/update-stats.mjs
 import { writeFileSync } from 'node:fs';
 
 const UID = 342002921; // 主播 B 站 UID（空间网址 space.bilibili.com/ 后面的数字）

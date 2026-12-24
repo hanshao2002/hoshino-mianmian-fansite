@@ -1636,7 +1636,7 @@ const GOODS_STATUS_CLASS = { '现货':'in', '预售中':'pre', '已售罄':'out'
       登记板昵称建议只用粉丝昵称，不要写真名或联系方式。
 
   【8】B站数据自动更新（粉丝数 / 投稿数）
-      原理：GitHub Actions 每小时运行 scripts/update-stats.mjs，
+      原理：GitHub Actions 每 24 小时运行 scripts/update-stats.mjs（北京时间每天 04:23），
       查询主播 UID（342002921）的公开数据并提交 data.json；
       网页加载时优先读 data.json，读不到回退 SITE_DATA.STATS 的手动值。
       启用步骤（仓库部署在 GitHub Pages 时）：

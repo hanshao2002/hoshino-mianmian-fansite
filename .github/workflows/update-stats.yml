@@ -1,10 +1,10 @@
-# 每小时自动更新主播 B 站粉丝数 / 投稿数到 data.json
+# 每 24 小时自动更新主播 B 站粉丝数 / 投稿数到 data.json
 # 需要在仓库 Settings → Actions → General 中开启「Read and write permissions」
 name: 更新B站数据
 
 on:
   schedule:
-    - cron: '23 * * * *'   # 每小时第 23 分（UTC），避开整点拥堵；GitHub 实际触发可能延迟数分钟
+    - cron: '23 20 * * *'   # 每天 UTC 20:23（北京时间次日 04:23），避开整点拥堵；GitHub 实际触发可能延迟数分钟
   workflow_dispatch:        # 允许在 Actions 页面手动触发
 
 permissions:
